@@ -1,0 +1,130 @@
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+/* En App.css */
+.user-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem; /* 4 * 0.25rem = 1rem (para gap-4) */
+  padding: 1.25rem; /* p-5 */
+  background-color: white;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.main-title {
+    /* text-4xl font-bold */
+    font-size: 2.25rem; /* text-4xl */
+    font-weight: 700; /* font-bold */
+    
+    /* text-center my-8 */
+    text-align: center; /* text-center */
+    margin-top: 2rem; /* my-8 */
+    margin-bottom: 2rem; /* my-8 */
+    
+    /* text-gray-800 */
+    color: #1f2937; /* text-gray-800 */
+}
+
+.users-container {
+    /* Layout y espaciado (grid grid-cols-1 gap-8 p-6) */
+    display: grid;
+    grid-template-columns: 1fr; /* grid-cols-1 (por defecto en móvil) */
+    gap: 2rem; /* gap-8 */
+    padding: 1.5rem; /* p-6 */
+    
+    /* Centrado y ancho máximo (max-w-7xl mx-auto) */
+    max-width: 1280px; /* max-w-7xl (valor aproximado) */
+    margin-left: auto; /* mx-auto */
+    margin-right: auto; /* mx-auto */
+}
+
+/* Media Query para pantallas medianas (md:grid-cols-2) */
+@media (min-width: 768px) { 
+    .users-container {
+        grid-template-columns: repeat(2, 1fr); /* 2 columnas */
+    }
+}
+
+/* Media Query para pantallas grandes (lg:grid-cols-3) */
+@media (min-width: 1024px) { 
+    .users-container {
+        grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+    }
+}
+
+.loading-message {
+    /* col-span-full */
+    grid-column: 1 / -1; /* Ocupa todas las columnas en el grid */
+    text-align: center;
+    
+    /* text-lg text-gray-500 */
+    font-size: 1.125rem; /* text-lg */
+    color: #6b7280; /* text-gray-500 */
+}
+
+.user-card {
+    /* Diseño Base */
+    padding: 1.25rem; 
+    background-color: #ffffff; 
+    border-radius: 0.75rem; 
+    border: 1px solid #f3f4f6; 
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: space-between; 
+
+    /* Animaciones y Hover */
+    transition-property: all; 
+    transition-duration: 300ms; 
+    cursor: pointer;
+}
+
+.user-card:hover {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); 
+    transform: scale(1.01); 
+}
+
+
+
+
+
